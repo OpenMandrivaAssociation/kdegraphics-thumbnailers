@@ -14,6 +14,7 @@ Source0:	https://invent.kde.org/graphics/kdegraphics-thumbnailers/-/archive/%{gi
 %else
 Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/kdegraphics-thumbnailers-%{version}.tar.xz
 %endif
+BuildRequires:	cmake(ECM)
 BuildRequires:	pkgconfig(Qt6Core)
 BuildRequires:	pkgconfig(Qt6Gui)
 BuildRequires:	cmake(KF6KIO)
